@@ -4,6 +4,7 @@ My [Agent Skills](https://agentskills.io) for Claude Code, Codex and other codin
 
 ## Skills
 
+- [performance-optimizer](skills/performance-optimizer/SKILL.md) - makes slow or memory-heavy code faster and proves it still behaves the same
 - [repo-audit](skills/repo-audit/SKILL.md) - finds bugs and performance issues in a repository and creates a report you can filter
 
 ## Installation
