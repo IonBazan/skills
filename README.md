@@ -12,4 +12,7 @@ My [Agent Skills](https://agentskills.io) for Claude Code, Codex and other codin
 npx skills add IonBazan/skills
 ```
 
-You can also copy a skill from the `skills` directory to `~/.claude/skills` (Claude Code) or `~/.agents/skills` (Codex, Gemini CLI).
+I manage mine with [chezmoi](https://chezmoi.io) in my [dotfiles](https://github.com/IonBazan/dotfiles). It clones this repository once and links it for all agents:
+
+- `~/.agents/skills` for Codex and Gemini CLI
+- `~/.claude/skills/ionbazan` for Claude Code, which loads it as a plugin, so skills are named like `/ionbazan:repo-audit`
