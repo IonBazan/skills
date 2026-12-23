@@ -1,0 +1,13 @@
+{
+  "name": "ionbazan",
+  "description": "My agent skills for Claude Code, Codex and other coding agents",
+  "owner": {
+    "name": "Ion Bazan"
+  },
+  "plugins": [
+    {
+      "name": "ion",
+      "source": "./"
+    }
+  ]
+}
