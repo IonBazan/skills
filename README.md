@@ -14,5 +14,6 @@ npx skills add IonBazan/skills
 
 I manage mine with [chezmoi](https://chezmoi.io) in my [dotfiles](https://github.com/IonBazan/dotfiles). It clones this repository once and links it for all agents:
 
-- `~/.agents/skills` for Codex and Gemini CLI
+- `~/.agents/skills/ionbazan` for Codex
+- `~/.gemini/skills` for Gemini CLI
 - `~/.claude/skills/ionbazan` for Claude Code, which loads it as a plugin, so skills are named like `/ionbazan:repo-audit`
