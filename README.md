@@ -9,14 +9,6 @@ My [Agent Skills](https://agentskills.io) for Claude Code, Codex and other codin
 
 ## Installation
 
-### chezmoi
-
-I manage mine with [chezmoi](https://chezmoi.io) in my [dotfiles](https://github.com/IonBazan/dotfiles). It clones this repository once and links it for all agents:
-
-- `~/.agents/skills/ion` for Codex
-- `~/.gemini/skills` for Gemini CLI
-- `~/.claude/skills/ion` for Claude Code, which loads it as a plugin, so skills are named like `/ion:repo-audit`
-
 ### Any agent
 
 ```bash
@@ -24,6 +16,14 @@ npx skills add IonBazan/skills
 ```
 
 Add `-g` to install them for all projects. Without it, they're added to the current one. Commit them there if you want cloud sessions for that project to use them too.
+
+### chezmoi
+
+I manage mine with [chezmoi](https://chezmoi.io) in my [dotfiles](https://github.com/IonBazan/dotfiles). It clones this repository once and links it for all agents:
+
+- `~/.agents/skills/ion` for Codex
+- `~/.gemini/skills` for Gemini CLI
+- `~/.claude/skills/ion` for Claude Code, which loads it as a plugin, so skills are named like `/ion:repo-audit`
 
 ### Claude on web, mobile and cloud
 
