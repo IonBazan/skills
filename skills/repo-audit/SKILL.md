@@ -101,6 +101,13 @@ The user needs to be able to:
 - scan the titles and open a finding for its details
 - copy the findings shown as Markdown
 
+Show tags and statuses as coloured labels, both in the list and in the details:
+
+- Give each value one colour and use it everywhere, including the filters and totals.
+- Make priority and status stand out most: red, amber and grey for `High`, `Medium` and `Low`, and blue, purple, green and grey for `Open`, `PR open`, `Fixed` and `Won't fix`.
+- Give each type its own softer colour. Keep size, impact, area and evidence neutral, since too many colours make the list harder to scan.
+- Always show the text too, and keep it readable in light and dark mode.
+
 End with what was checked and found to be fine, what wasn't covered, and the environment, including test results and anything that affected the measurements.
 
 Keep the findings as data in the page, one per line and starting with the ID and status, so later updates are small edits. Escape their text when rendering, since code samples contain HTML characters.
@@ -125,4 +132,4 @@ IDs such as `B3` or `P1` are how the user refers to findings, so keep them stabl
 
 **Fixing findings.** Check that the finding still applies to the branch you start from. Unless the user groups them, treat each finding as its own change, and turn the reproduction into a test. Once there is a branch or PR, update its status in the report.
 
-**Updating the report.** Compare open findings with commits, issues and PRs made since the audit. Set `status`, add the link, and re-run the reproduction when the user wants confirmation and not just a status check. A closed PR that wasn't merged doesn't fix anything. Edit the existing page and publish to the same link, keeping its design. Tell the user what changed.
+**Updating the report.** Compare open findings with commits, issues and PRs made since the audit. Set the status to `PR open`, `Fixed` or `Won't fix` where it changed, add the link, and re-run the reproduction when the user wants confirmation and not just a status check. A closed PR that wasn't merged doesn't fix anything. Edit the existing page and publish to the same link, keeping its design. Tell the user what changed.
